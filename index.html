@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Task</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Add Task</h1>
+
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Enter task title" required />
+      <textarea id="description" placeholder="Enter task description" required></textarea>
+
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <a href="tasks.html">View All Tasks</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

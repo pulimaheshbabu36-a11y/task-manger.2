@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #f4f4f4);
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  width: 650px;
+  max-width: 95%;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea,
+select,
+button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #00ff0d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #2db300;
+}
+
+.task-card {
+  background: #f9f9f9;
+  margin-top: 18px;
+  padding: 15px;
+  border-left: 6px solid #007bff;
+  border-radius: 10px;
+}
+
+.task-card h3 {
+  margin-top: 0;
+}
+
+.task-card button {
+  margin-right: 8px;
+  margin-top: 8px;
+}
